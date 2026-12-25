@@ -1,2 +1,2 @@
-# 浮休推送中心
-Gotify v3.2.0 on Hostless free app. Data in container filesystem, redeploy resets users/apps.
+# 小浮推送中心 (ntfy)
+ntfy v2.39.0 on Hostless. Topic secret in drawer. Cache/auth in /tmp, redeploy resets history.
